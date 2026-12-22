@@ -1,0 +1,133 @@
+group,sign,members,expected,share_of_days,group_size,group_chi_square,group_p_value
+all since 1789,Aries,1005,1006.3,0.0835,12052,50.25,<0.001
+all since 1789,Taurus,953,1023.2,0.0849,12052,50.25,<0.001
+all since 1789,Gemini,930,1034.1,0.0858,12052,50.25,<0.001
+all since 1789,Cancer,930,1037.7,0.0861,12052,50.25,<0.001
+all since 1789,Leo,1000,1031.7,0.0856,12052,50.25,<0.001
+all since 1789,Virgo,1069,1018.4,0.0845,12052,50.25,<0.001
+all since 1789,Libra,1040,1001.5,0.0831,12052,50.25,<0.001
+all since 1789,Scorpio,988,985.9,0.0818,12052,50.25,<0.001
+all since 1789,Sagittarius,970,973.8,0.0808,12052,50.25,<0.001
+all since 1789,Capricorn,1031,971.4,0.0806,12052,50.25,<0.001
+all since 1789,Aquarius,1047,976.2,0.081,12052,50.25,<0.001
+all since 1789,Pisces,1089,989.5,0.0821,12052,50.25,<0.001
+ever a senator,Aries,146,159.2,0.0835,1906,27.72,0.004
+ever a senator,Taurus,140,161.8,0.0849,1906,27.72,0.004
+ever a senator,Gemini,132,163.5,0.0858,1906,27.72,0.004
+ever a senator,Cancer,137,164.1,0.0861,1906,27.72,0.004
+ever a senator,Leo,163,163.2,0.0856,1906,27.72,0.004
+ever a senator,Virgo,190,161.1,0.0845,1906,27.72,0.004
+ever a senator,Libra,158,158.4,0.0831,1906,27.72,0.004
+ever a senator,Scorpio,171,155.9,0.0818,1906,27.72,0.004
+ever a senator,Sagittarius,166,154,0.0808,1906,27.72,0.004
+ever a senator,Capricorn,179,153.6,0.0806,1906,27.72,0.004
+ever a senator,Aquarius,153,154.4,0.081,1906,27.72,0.004
+ever a senator,Pisces,171,156.5,0.0821,1906,27.72,0.004
+Democrats,Aries,452,442.6,0.0835,5301,21.91,0.025
+Democrats,Taurus,424,450.1,0.0849,5301,21.91,0.025
+Democrats,Gemini,394,454.8,0.0858,5301,21.91,0.025
+Democrats,Cancer,417,456.4,0.0861,5301,21.91,0.025
+Democrats,Leo,442,453.8,0.0856,5301,21.91,0.025
+Democrats,Virgo,459,447.9,0.0845,5301,21.91,0.025
+Democrats,Libra,475,440.5,0.0831,5301,21.91,0.025
+Democrats,Scorpio,447,433.6,0.0818,5301,21.91,0.025
+Democrats,Sagittarius,425,428.3,0.0808,5301,21.91,0.025
+Democrats,Capricorn,454,427.3,0.0806,5301,21.91,0.025
+Democrats,Aquarius,441,429.4,0.081,5301,21.91,0.025
+Democrats,Pisces,471,435.2,0.0821,5301,21.91,0.025
+Republicans,Aries,409,420.8,0.0835,5039,19.12,0.059
+Republicans,Taurus,379,427.8,0.0849,5039,19.12,0.059
+Republicans,Gemini,421,432.3,0.0858,5039,19.12,0.059
+Republicans,Cancer,406,433.9,0.0861,5039,19.12,0.059
+Republicans,Leo,427,431.3,0.0856,5039,19.12,0.059
+Republicans,Virgo,467,425.8,0.0845,5039,19.12,0.059
+Republicans,Libra,423,418.7,0.0831,5039,19.12,0.059
+Republicans,Scorpio,393,412.2,0.0818,5039,19.12,0.059
+Republicans,Sagittarius,403,407.2,0.0808,5039,19.12,0.059
+Republicans,Capricorn,422,406.1,0.0806,5039,19.12,0.059
+Republicans,Aquarius,445,408.2,0.081,5039,19.12,0.059
+Republicans,Pisces,444,413.7,0.0821,5039,19.12,0.059
+women,Aries,43,37.8,0.0835,453,7.67,0.742
+women,Taurus,28,38.5,0.0849,453,7.67,0.742
+women,Gemini,41,38.9,0.0858,453,7.67,0.742
+women,Cancer,48,39,0.0861,453,7.67,0.742
+women,Leo,40,38.8,0.0856,453,7.67,0.742
+women,Virgo,36,38.3,0.0845,453,7.67,0.742
+women,Libra,34,37.6,0.0831,453,7.67,0.742
+women,Scorpio,39,37.1,0.0818,453,7.67,0.742
+women,Sagittarius,40,36.6,0.0808,453,7.67,0.742
+women,Capricorn,31,36.5,0.0806,453,7.67,0.742
+women,Aquarius,38,36.7,0.081,453,7.67,0.742
+women,Pisces,35,37.2,0.0821,453,7.67,0.742
+sitting 2026-12-22,Aries,39,44.5,0.0835,533,20.86,0.035
+sitting 2026-12-22,Taurus,42,45.3,0.0849,533,20.86,0.035
+sitting 2026-12-22,Gemini,46,45.7,0.0858,533,20.86,0.035
+sitting 2026-12-22,Cancer,44,45.9,0.0861,533,20.86,0.035
+sitting 2026-12-22,Leo,34,45.6,0.0856,533,20.86,0.035
+sitting 2026-12-22,Virgo,45,45,0.0845,533,20.86,0.035
+sitting 2026-12-22,Libra,47,44.3,0.0831,533,20.86,0.035
+sitting 2026-12-22,Scorpio,52,43.6,0.0818,533,20.86,0.035
+sitting 2026-12-22,Sagittarius,38,43.1,0.0808,533,20.86,0.035
+sitting 2026-12-22,Capricorn,30,43,0.0806,533,20.86,0.035
+sitting 2026-12-22,Aquarius,62,43.2,0.081,533,20.86,0.035
+sitting 2026-12-22,Pisces,54,43.8,0.0821,533,20.86,0.035
+sitting Senate,Aries,5,8.4,0.0835,100,4.54,0.951
+sitting Senate,Taurus,9,8.5,0.0849,100,4.54,0.951
+sitting Senate,Gemini,8,8.6,0.0858,100,4.54,0.951
+sitting Senate,Cancer,9,8.6,0.0861,100,4.54,0.951
+sitting Senate,Leo,9,8.6,0.0856,100,4.54,0.951
+sitting Senate,Virgo,8,8.5,0.0845,100,4.54,0.951
+sitting Senate,Libra,7,8.3,0.0831,100,4.54,0.951
+sitting Senate,Scorpio,10,8.2,0.0818,100,4.54,0.951
+sitting Senate,Sagittarius,10,8.1,0.0808,100,4.54,0.951
+sitting Senate,Capricorn,5,8.1,0.0806,100,4.54,0.951
+sitting Senate,Aquarius,10,8.1,0.081,100,4.54,0.951
+sitting Senate,Pisces,10,8.2,0.0821,100,4.54,0.951
+sitting House,Aries,34,36.2,0.0835,433,20.67,0.037
+sitting House,Taurus,33,36.8,0.0849,433,20.67,0.037
+sitting House,Gemini,38,37.2,0.0858,433,20.67,0.037
+sitting House,Cancer,35,37.3,0.0861,433,20.67,0.037
+sitting House,Leo,25,37.1,0.0856,433,20.67,0.037
+sitting House,Virgo,37,36.6,0.0845,433,20.67,0.037
+sitting House,Libra,40,36,0.0831,433,20.67,0.037
+sitting House,Scorpio,42,35.4,0.0818,433,20.67,0.037
+sitting House,Sagittarius,28,35,0.0808,433,20.67,0.037
+sitting House,Capricorn,25,34.9,0.0806,433,20.67,0.037
+sitting House,Aquarius,52,35.1,0.081,433,20.67,0.037
+sitting House,Pisces,44,35.5,0.0821,433,20.67,0.037
+sitting Democrats,Aries,20,21.7,0.0835,260,16.12,0.137
+sitting Democrats,Taurus,16,22.1,0.0849,260,16.12,0.137
+sitting Democrats,Gemini,27,22.3,0.0858,260,16.12,0.137
+sitting Democrats,Cancer,22,22.4,0.0861,260,16.12,0.137
+sitting Democrats,Leo,17,22.3,0.0856,260,16.12,0.137
+sitting Democrats,Virgo,21,22,0.0845,260,16.12,0.137
+sitting Democrats,Libra,26,21.6,0.0831,260,16.12,0.137
+sitting Democrats,Scorpio,24,21.3,0.0818,260,16.12,0.137
+sitting Democrats,Sagittarius,22,21,0.0808,260,16.12,0.137
+sitting Democrats,Capricorn,10,21,0.0806,260,16.12,0.137
+sitting Democrats,Aquarius,31,21.1,0.081,260,16.12,0.137
+sitting Democrats,Pisces,24,21.3,0.0821,260,16.12,0.137
+sitting Republicans,Aries,18,22.5,0.0835,270,12.94,0.297
+sitting Republicans,Taurus,26,22.9,0.0849,270,12.94,0.297
+sitting Republicans,Gemini,19,23.2,0.0858,270,12.94,0.297
+sitting Republicans,Cancer,22,23.2,0.0861,270,12.94,0.297
+sitting Republicans,Leo,17,23.1,0.0856,270,12.94,0.297
+sitting Republicans,Virgo,23,22.8,0.0845,270,12.94,0.297
+sitting Republicans,Libra,21,22.4,0.0831,270,12.94,0.297
+sitting Republicans,Scorpio,28,22.1,0.0818,270,12.94,0.297
+sitting Republicans,Sagittarius,16,21.8,0.0808,270,12.94,0.297
+sitting Republicans,Capricorn,20,21.8,0.0806,270,12.94,0.297
+sitting Republicans,Aquarius,30,21.9,0.081,270,12.94,0.297
+sitting Republicans,Pisces,30,22.2,0.0821,270,12.94,0.297
+born since 1900,Aries,271,271.9,0.0835,3256,7.81,0.731
+born since 1900,Taurus,271,276.4,0.0849,3256,7.81,0.731
+born since 1900,Gemini,278,279.4,0.0858,3256,7.81,0.731
+born since 1900,Cancer,292,280.3,0.0861,3256,7.81,0.731
+born since 1900,Leo,284,278.7,0.0856,3256,7.81,0.731
+born since 1900,Virgo,290,275.1,0.0845,3256,7.81,0.731
+born since 1900,Libra,278,270.6,0.0831,3256,7.81,0.731
+born since 1900,Scorpio,250,266.3,0.0818,3256,7.81,0.731
+born since 1900,Sagittarius,245,263.1,0.0808,3256,7.81,0.731
+born since 1900,Capricorn,238,262.4,0.0806,3256,7.81,0.731
+born since 1900,Aquarius,281,263.7,0.081,3256,7.81,0.731
+born since 1900,Pisces,278,267.3,0.0821,3256,7.81,0.731

@@ -1,6 +1,8 @@
 # Dreaming Zodiac Open Data
 
-Ten small, documented data sets about birthdays, zodiac signs, the Moon, dreams and the next two total solar eclipses. They come from studies published on [Dreaming Zodiac](https://www.dreamingzodiac.com/data), and every file is plain CSV (UTF-8, comma separated, one header row).
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25531335.svg)](https://doi.org/10.5281/zenodo.25531335)
+
+Eleven small, documented data sets about birthdays, zodiac signs, the Moon, dreams and the next two total solar eclipses. They come from studies published on [Dreaming Zodiac](https://www.dreamingzodiac.com/data), and every file is plain CSV (UTF-8, comma separated, one header row).
 
 Several of them test popular beliefs, and some of the answers are "no": Nobel laureates are spread over the zodiac signs as chance would have it, and the full moon barely changes the number of births. Astrology and numerology are cultural traditions; nothing here is evidence that they predict anything.
 
@@ -16,6 +18,7 @@ Several of them test popular beliefs, and some of the answers are "no": Nobel la
 | [How many people live in the path of totality, and in which countries and cities?](#eclipse-2027) | About 38.6 million people in 395 towns of 15,000+ live inside the path – most in Algeria and Saudi Arabia; Jeddah is the largest city in totality and Algiers misses it at 99.9 %. | [CSV](data/total-solar-eclipse-2027-population.csv) |
 | [How many people in Australia and New Zealand live inside the path of totality, and how long does it last in each place?](#eclipse-2028) | About 8.1 million people in 75 towns of 15,000+ live inside the path – 70 % of them in Sydney (3 min 48 s of totality); Newcastle misses it at 99.7 %. | [CSV](data/total-solar-eclipse-2028-australia-new-zealand.csv) |
 | [Is any zodiac sign over-represented among Nobel laureates?](#nobel-signs) | No – the spread fits chance (p = 0.156). | [CSV](data/nobel-laureates-by-sun-sign.csv), [CSV](data/nobel-laureates-birth-dates.csv) |
+| [Are some zodiac signs and birthdays over-represented in the US Congress?](#congress-signs) | One birthday stands out: 70 members were born on February 22, George Washington's birthday, about twice the 33 expected. | [CSV](data/us-congress-members-by-sun-sign.csv), [CSV](data/us-congress-members-by-birthday.csv) |
 
 <a id="zodiac-births"></a>
 
@@ -159,6 +162,21 @@ Full study: [dreamingzodiac.com/articles/total-solar-eclipse-july-2028-australia
 
 Full study: [dreamingzodiac.com/articles/smartest-zodiac-sign](https://www.dreamingzodiac.com/articles/smartest-zodiac-sign)
 
+<a id="congress-signs"></a>
+
+## Members of the US Congress by Sun sign and birthday, 1789–2026
+
+**Are some zodiac signs and birthdays over-represented in the US Congress?** February 22, George Washington's birthday, is the most common birthday: 70 of 12,052 members with a full birth date, against about 33 expected. The surplus appears in all five birth periods tested. Among all members Pisces leads, but for members born since 1900 the signs fit chance (p = 0.731).
+
+**Method.** Birth dates of 12,771 members, 12,052 of them complete and from 1753 on (earlier dates may follow the Julian calendar); Sun sign from our ephemeris; expected counts from the share of days the Sun spends in each sign. We tested many dates and groups, so treat small differences with caution.
+
+**Source.** [congress-legislators, the @unitedstates project](https://github.com/unitedstates/congress-legislators) (CC0).
+
+- [`us-congress-members-by-sun-sign.csv`](data/us-congress-members-by-sun-sign.csv): `group` set of members; `members` observed; `expected` from `share_of_days`; `group_size`; `group_chi_square`, `group_p_value` test for the whole group
+- [`us-congress-members-by-birthday.csv`](data/us-congress-members-by-birthday.csv): `month_day` (MM-DD); `members` born on that date
+
+Full study: [dreamingzodiac.com/articles/zodiac-sign-of-most-politicians](https://www.dreamingzodiac.com/articles/zodiac-sign-of-most-politicians)
+
 ## Use in Python
 
 ```python
@@ -172,6 +190,6 @@ print(births.sort_values("births_per_day", ascending=False)[["sign", "births_per
 
 The data sets are free to use, also commercially, under [CC BY 4.0](LICENSE). Please credit Dreaming Zodiac with a link to https://www.dreamingzodiac.com/data, and keep the credit of the original source named in each section.
 
-> Dreaming Zodiac (2026). Dreaming Zodiac Open Data [Data set]. https://www.dreamingzodiac.com/data
+> Dreaming Zodiac (2026). Dreaming Zodiac Open Data [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25531335
 
 Found a mistake? Please open an issue.
