@@ -1,0 +1,31 @@
+level,place,lat,lon,time_zone,kind,totality_seconds,pct_sun_covered,sun_altitude_deg,partial_begins_local,maximum_local,partial_ends_local,people_in_totality
+place,Christmas Island,-10.42,105.68,Indian/Christmas,total,233,100,35,07:39,08:56,10:25,
+place,"Wyndham, WA",-15.48,128.12,Australia/Perth,total,202,100,53,09:25,10:59,12:31,
+place,"Kununurra, WA",-15.77,128.74,Australia/Perth,total,173,100,53,09:27,11:01,12:33,
+place,"Tennant Creek, NT",-19.65,134.19,Australia/Darwin,total,205,100,50,11:16,12:49,14:17,
+place,"Bourke, NSW",-30.09,145.94,Australia/Sydney,total,245,100,35,12:27,13:52,15:09,
+place,"Dubbo, NSW",-32.24,148.6,Australia/Sydney,total,230,100,32,12:34,13:57,15:12,
+place,"Bathurst, NSW",-33.42,149.58,Australia/Sydney,total,180,100,30,12:37,13:59,15:13,
+place,"Sydney, NSW",-33.8678,151.2073,Australia/Sydney,total,228,100,29,12:40,14:01,15:14,
+place,"Queenstown, NZ",-45.03,168.66,Pacific/Auckland,total,174,100,10,15:07,16:16,17:20,
+place,"Dunedin, NZ",-45.8742,170.5036,Pacific/Auckland,total,171,100,8,15:09,16:17,17:20,
+place,"Newcastle, NSW",-32.93,151.78,Australia/Sydney,partial,0,99.7,29,12:41,14:02,15:15,
+place,"Invercargill, NZ",-46.41,168.35,Pacific/Auckland,partial,0,98.8,9,15:06,16:15,17:19,
+place,"Canberra, ACT",-35.28,149.13,Australia/Sydney,partial,0,96.2,29,12:37,13:58,15:12,
+place,Denpasar (Bali),-8.65,115.22,Asia/Makassar,partial,0,95.8,47,08:51,10:16,11:50,
+place,"Alice Springs, NT",-23.7,133.88,Australia/Darwin,partial,0,95.4,46,11:21,12:53,14:19,
+place,"Christchurch, NZ",-43.53,172.64,Pacific/Auckland,partial,0,93.2,8,15:12,16:19,17:21,
+place,Jakarta,-6.21,106.85,Asia/Jakarta,partial,0,88.8,38,07:38,08:54,10:23,
+place,"Darwin, NT",-12.46,130.84,Australia/Darwin,partial,0,88.1,57,10:59,12:32,14:03,
+place,"Wellington, NZ",-41.29,174.78,Pacific/Auckland,partial,0,82.6,8,15:15,16:22,17:22,
+place,"Brisbane, QLD",-27.47,153.03,Australia/Brisbane,partial,0,81.5,33,12:41,14:01,15:14,
+place,"Melbourne, VIC",-37.81,144.96,Australia/Melbourne,partial,0,81.4,29,12:32,13:52,15:07,
+place,"Adelaide, SA",-34.93,138.6,Australia/Adelaide,partial,0,76.2,34,11:47,13:11,14:29,
+place,"Hobart, TAS",-42.88,147.33,Australia/Hobart,partial,0,73.4,23,12:40,13:56,15:07,
+place,"Auckland, NZ",-36.85,174.76,Pacific/Auckland,partial,0,67.8,10,15:18,16:23,17:23,
+place,Singapore,1.29,103.85,Asia/Singapore,partial,0,60.1,36,08:34,09:44,11:03,
+place,"Perth, WA",-31.95,115.86,Australia/Perth,partial,0,50.2,33,09:30,10:47,12:08,
+country,Australia,,,,total,,100,,,,,7947810
+country,New Zealand,,,,total,,100,,,,,132800
+country,Christmas Island,,,,total,,100,,,,,1355
+country,Cocos (Keeling) Islands,,,,total,,100,,,,,120

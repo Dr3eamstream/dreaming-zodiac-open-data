@@ -1,0 +1,11 @@
+moon_phase,births_vs_expected_pct,days
+New moon,0.03,903
+Waxing crescent,0.09,902
+First quarter,0.13,939
+Waxing gibbous,0.05,921
+Full moon,0.25,899
+Waning gibbous,-0.28,913
+Last quarter,-0.24,923
+Waning crescent,-0.04,929
+Exact full-moon day (US Eastern date),0.74,249
+Exact new-moon day (US Eastern date),-0.04,247

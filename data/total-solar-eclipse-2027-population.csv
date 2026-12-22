@@ -1,0 +1,36 @@
+level,place,country,towns_in_totality,people,totality_seconds,sun_altitude_deg,pct_sun_covered
+country,Algeria,Algeria,168,10566894,330,,100
+country,Saudi Arabia,Saudi Arabia,26,9189376,371,,100
+country,Egypt,Egypt,58,5868963,383,,100
+country,Morocco,Morocco,32,3936500,293,,100
+country,Spain,Spain,43,2953939,288,,100
+country,Tunisia,Tunisia,50,2496614,343,,100
+country,Yemen,Yemen,8,2253726,354,,100
+country,Libya,Libya,6,1016301,369,,100
+country,Somalia,Somalia,3,293587,327,,100
+country,Gibraltar,Gibraltar,1,26544,267,,100
+city,Jeddah,Saudi Arabia,,4697000,359,76,100
+city,Sanaa,Yemen,,1937451,137,67,100
+city,Makkah,Saudi Arabia,,1578722,306,75,100
+city,Tangier,Morocco,,1035141,290,38,100
+city,Oran,Algeria,,803329,308,43,100
+city,Benghazi,Libya,,757490,369,68,100
+city,Ta’if,Saudi Arabia,,688693,233,75,100
+city,Málaga,Spain,,592346,113,39,100
+city,Oujda,Morocco,,539711,57,42,100
+city,Assiut,Egypt,,528669,367,81,100
+city,Najrān,Saudi Arabia,,505652,330,68,100
+city,Esna,Egypt,,462787,345,82,100
+city,Luxor,Egypt,,422407,381,82,100
+city,Tétouan,Morocco,,415810,291,38,100
+city,Kom Ombo,Egypt,,409311,219,83,100
+city,Al Hoceïma,Morocco,,395644,266,40,100
+city,Khamis Mushait,Saudi Arabia,,387553,360,70,100
+city,Blida,Algeria,,331779,173,47,100
+city,Batna,Algeria,,289504,316,51,100
+city,Minya,Egypt,,283605,252,80,100
+near miss,Algiers,Algeria,,,0,,99.9
+near miss,Seville,Spain,,,0,,98.4
+near miss,Tunis,Tunisia,,,0,,97.1
+near miss,Cairo,Egypt,,,0,,94.7
+near miss,Riyadh,Saudi Arabia,,,0,,75.8
