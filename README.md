@@ -94,11 +94,11 @@ Full study: [dreamingzodiac.com/articles/human-design-centers](https://www.dream
 
 **Is the healing-crystal boom over – and where did the interest go?** All ten crystal searches we tracked fell in the US between 2022 and 2026 ('healing crystals' -59 %, 'clear quartz meaning' -73 %), while precious-gem searches rose ('sapphire meaning' +81 %, 'diamond meaning' +48 %) and 'cat spiritual meaning' rose 52 %.
 
-**Method.** Weekly US Google Trends interest (262 weeks to 2026-12-13) for 30 terms (crystals, birthstones and animal signs) in comparisons of five, each anchored by 'owl spiritual meaning'; each term averaged over five consecutive 52-week windows; change = last window / first window − 1. Values are on the scale of their own comparison.
+**Method.** Weekly US Google Trends interest (262 weeks to 2026-12-13) for 36 terms (crystals, birthstones and animal signs) in comparisons of five, each anchored by 'owl spiritual meaning'; each term averaged over five consecutive 52-week windows; change = last window / first window − 1. Values are on the scale of their own comparison.
 
 **Source.** [Google Trends](https://trends.google.com/), US.
 
-- [`crystal-and-spiritual-sign-searches-2022-2026.csv`](data/crystal-and-spiritual-sign-searches-2022-2026.csv) (36 rows): `comparison` the group a term was compared in (values are only comparable inside one group); `window_2022` … `window_2026` 52-week averages (36 rows because the anchor term appears once in every group); `change_2022_2026_pct`
+- [`crystal-and-spiritual-sign-searches-2022-2026.csv`](data/crystal-and-spiritual-sign-searches-2022-2026.csv) (36 rows): `comparison` topic group; `window_2022` … `window_2026` 52-week averages; `change_2022_2026_pct`. Terms were measured in several comparisons with different scales, so follow one term over time rather than comparing the levels of two terms
 
 Full study: [dreamingzodiac.com/articles/healing-crystals](https://www.dreamingzodiac.com/articles/healing-crystals)
 
