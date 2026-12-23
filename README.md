@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25531335.svg)](https://doi.org/10.5281/zenodo.25531335)
 
-Eleven small, documented data sets about birthdays, zodiac signs, the Moon, dreams and the next two total solar eclipses. They come from studies published on [Dreaming Zodiac](https://www.dreamingzodiac.com/data), and every file is plain CSV (UTF-8, comma separated, one header row).
+Seventeen small, documented data sets about birthdays, zodiac signs, the Moon, Mercury retrogrades, planet positions, Lunar New Year, dreams and the next two total solar eclipses. They come from studies published on [Dreaming Zodiac](https://www.dreamingzodiac.com/data), and every file is plain CSV (UTF-8, comma separated, one header row).
 
 Several of them test popular beliefs, and some of the answers are "no": Nobel laureates are spread over the zodiac signs as chance would have it, and the full moon barely changes the number of births. Astrology and numerology are cultural traditions; nothing here is evidence that they predict anything.
 
@@ -12,13 +12,19 @@ Several of them test popular beliefs, and some of the answers are "no": Nobel la
 | [Are more babies born on a full moon?](#moon-phase-births) | Barely: the calendar day of the full moon had 0.74 % more births than expected (±0.32 points), far smaller than the weekday or holiday effects. | [CSV](data/us-births-by-moon-phase-1994-2014.csv) |
 | [What is the rarest Life Path number?](#life-path-births) | Life Path 33 is the rarest: 0.29 % of births with the reduce-each-part method. | [CSV](data/life-path-numbers-us-births-1994-2014.csv) |
 | [What do people dream about most – judging by what they search?](#dream-search-index) | Teeth falling out leads (7.8 % of matched points), ahead of snakes and death and the dead. | [CSV](data/dream-search-index-2026.csv) |
-| [How common is each defined, undefined and open Human Design center?](#human-design-centers) | The average chart has 4.81 defined centers. | [CSV](data/human-design-centers-20000-charts.csv) |
+| [How common is each defined, undefined and open Human Design center?](#human-design-centers) | The average chart has 4.80 defined centers. | [CSV](data/human-design-centers-20000-charts.csv) |
 | [Is the healing-crystal boom over – and where did the interest go?](#crystal-search-trends) | All ten crystal searches we tracked fell in the US between 2022 and 2026 ('healing crystals' -59 %, 'clear quartz meaning' -73 %), while precious-gem searches rose ('sapphire meaning' +81 %, 'diamond meaning' +48 %) and 'cat spiritual meaning' rose 52 %. | [CSV](data/crystal-and-spiritual-sign-searches-2022-2026.csv) |
 | [What can a birth chart show without a birth time?](#no-birth-time) | The Moon changes sign on 43.9 % of days, so without a time it is often uncertain; on 48.9 % of days no Sun, Moon or planet changes sign at all. | [CSV](data/sign-change-on-birth-day-1950-2025.csv) |
 | [How many people live in the path of totality, and in which countries and cities?](#eclipse-2027) | About 38.6 million people in 395 towns of 15,000+ live inside the path – most in Algeria and Saudi Arabia; Jeddah is the largest city in totality and Algiers misses it at 99.9 %. | [CSV](data/total-solar-eclipse-2027-population.csv) |
 | [How many people in Australia and New Zealand live inside the path of totality, and how long does it last in each place?](#eclipse-2028) | About 8.1 million people in 75 towns of 15,000+ live inside the path – 70 % of them in Sydney (3 min 48 s of totality); Newcastle misses it at 99.7 %. | [CSV](data/total-solar-eclipse-2028-australia-new-zealand.csv) |
 | [Is any zodiac sign over-represented among Nobel laureates?](#nobel-signs) | No – the spread fits chance (p = 0.156). | [CSV](data/nobel-laureates-by-sun-sign.csv), [CSV](data/nobel-laureates-birth-dates.csv) |
 | [Are some zodiac signs and birthdays over-represented in the US Congress?](#congress-signs) | One birthday stands out: 70 members were born on February 22, George Washington's birthday, about twice the 33 expected. | [CSV](data/us-congress-members-by-sun-sign.csv), [CSV](data/us-congress-members-by-birthday.csv) |
+| [How often and for how long is Mercury retrograde?](#mercury-retrogrades) | Mercury turns retrograde 633 times in 201 years and spends 19.1 % of the time moving backwards. | [CSV](data/mercury-retrogrades-1900-2100.csv) |
+| [How much do the zodiac sign dates move from year to year?](#zodiac-sign-dates) | Each of the 12 boundaries wanders across about two and a half days between 1900 and 2100. For births from 1950 to 2025 a standard list of fixed dates gives the wrong Sun sign for 1.3 % of birth moments (UTC), about one in 79. | [CSV](data/zodiac-sign-dates-1900-2100.csv) |
+| [Are fewer babies born in the Year of the Goat?](#goat-year-births) | In China, yes: the birth rate was below the surrounding years in all five Goat years from 1967 to 2015, by 4.8 % on average, the lowest of the twelve animals. | [CSV](data/birth-rate-by-chinese-zodiac-year-1962-2022.csv) |
+| [Is Lunar New Year on the same day in China, Korea and Vietnam?](#lunar-new-year-dates) | Usually. From 1976 to 2050 the dates differ in only seven years: 1985, 1988, 1997, 2007, 2027, 2028 and 2030. In 2027 China and Vietnam celebrate on February 6 and South Korea on February 7, because the new moon falls at 23:56 in Beijing and 00:56 in Seoul. | [CSV](data/lunar-new-year-china-korea-vietnam-1976-2100.csv) |
+| [Which rising sign is the rarest?](#rising-sign-frequency) | In the northern hemisphere Aries and Pisces: 5.0 % each at 40° north, against 10.6 % for Leo and for Scorpio. | [CSV](data/rising-sign-frequency-by-latitude.csv) |
+| [Where are the planets on a given day?](#ephemeris) | Daily positions of the Sun, Moon, planets and mean lunar node for 2025–2030. | [2025](data/ephemeris-2025.csv), [2026](data/ephemeris-2026.csv), [2027](data/ephemeris-2027.csv), [2028](data/ephemeris-2028.csv), [2029](data/ephemeris-2029.csv), [2030](data/ephemeris-2030.csv) |
 
 <a id="zodiac-births"></a>
 
@@ -81,7 +87,7 @@ Full study: [dreamingzodiac.com/articles/most-common-dreams](https://www.dreamin
 
 ## Human Design centers in 20,000 charts
 
-**How common is each defined, undefined and open Human Design center?** The average chart has 4.81 defined centers. The Head center is the one most often completely open (35.6 %).
+**How common is each defined, undefined and open Human Design center?** The average chart has 4.80 defined centers. The Head center is the one most often completely open (35.6 %).
 
 **Method.** 20,000 seeded random birth moments 1950–2010 (seed 20261127), each charted with our own Human Design code; a center is open when none of its gates is activated.
 
@@ -177,6 +183,88 @@ Full study: [dreamingzodiac.com/articles/smartest-zodiac-sign](https://www.dream
 
 Full study: [dreamingzodiac.com/articles/zodiac-sign-of-most-politicians](https://www.dreamingzodiac.com/articles/zodiac-sign-of-most-politicians)
 
+<a id="mercury-retrogrades"></a>
+
+## Every Mercury retrograde, 1900–2100
+
+**How often and for how long is Mercury retrograde?** Mercury turns retrograde 633 times in 201 years and spends 19.1 % of the time moving backwards. A retrograde lasts 22.2 days on average, from 19.8 (1912) to 24.2 days (2072). 171 years have three starts, 30 have four; the next year with four is 2029.
+
+**Method.** Daily apparent geocentric longitudes of Mercury (ecliptic of date) from NASA JPL Horizons; each station is the turning point of a curve fitted through seven daily positions. Times in UT.
+
+**Source.** [NASA JPL Horizons](https://ssd.jpl.nasa.gov/horizons/).
+
+- [`mercury-retrogrades-1900-2100.csv`](data/mercury-retrogrades-1900-2100.csv) (633 rows): `station_retrograde_utc`, `station_direct_utc` start and end; `degree`, `sign` and `degree_direct`, `sign_direct` Mercury's position at each; `days` length
+
+More: [dreamingzodiac.com/articles/mercury-retrograde-dates-survival-guide](https://www.dreamingzodiac.com/articles/mercury-retrograde-dates-survival-guide)
+
+<a id="zodiac-sign-dates"></a>
+
+## Exact zodiac sign dates, 1900–2100
+
+**How much do the zodiac sign dates move from year to year?** Each of the 12 boundaries wanders across about two and a half days between 1900 and 2100. For births from 1950 to 2025 a standard list of fixed dates gives the wrong Sun sign for 1.3 % of birth moments (UTC), about one in 79.
+
+**Method.** Daily apparent geocentric longitudes of the Sun (ecliptic of date) from NASA JPL Horizons; the moment the Sun reaches each multiple of 30° was solved from a curve through seven daily positions. Times in UT.
+
+**Source.** [NASA JPL Horizons](https://ssd.jpl.nasa.gov/horizons/).
+
+- [`zodiac-sign-dates-1900-2100.csv`](data/zodiac-sign-dates-1900-2100.csv) (201 rows): one row per year; `sun_enters_…_utc` moment the Sun enters each sign
+
+More: [dreamingzodiac.com/articles/zodiac-season-dates-2027](https://www.dreamingzodiac.com/articles/zodiac-season-dates-2027)
+
+<a id="goat-year-births"></a>
+
+## Birth rates by Chinese zodiac year, 1962–2022
+
+**Are fewer babies born in the Year of the Goat?** In China, yes: the birth rate was below the surrounding years in all five Goat years from 1967 to 2015, by 4.8 % on average, the lowest of the twelve animals. South Korea, Vietnam and Japan show no such dip. In the Dragon year 2012 it was 12 % above in China and 20 % in Hong Kong.
+
+**Method.** Crude birth rate of each calendar year divided by the mean of the two years before and the two years after. Calendar years stand in for lunar years, which start in late January or February. Policy changes (for example China's in 1979 and 2016) are not removed.
+
+**Source.** [World Bank, World Development Indicators, SP.DYN.CBRT.IN (CC BY 4.0)](https://data.worldbank.org/indicator/SP.DYN.CBRT.IN).
+
+- [`birth-rate-by-chinese-zodiac-year-1962-2022.csv`](data/birth-rate-by-chinese-zodiac-year-1962-2022.csv) (610 rows): `chinese_zodiac_year` animal; `births_per_1000` crude birth rate; `difference_from_neighbouring_years_percent`
+
+More: [dreamingzodiac.com/articles/chinese-new-year-2027-year-of-the-fire-goat](https://www.dreamingzodiac.com/articles/chinese-new-year-2027-year-of-the-fire-goat)
+
+<a id="lunar-new-year-dates"></a>
+
+## Lunar New Year dates in China, South Korea and Vietnam, 1976–2100
+
+**Is Lunar New Year on the same day in China, Korea and Vietnam?** Usually. From 1976 to 2050 the dates differ in only seven years: 1985, 1988, 1997, 2007, 2027, 2028 and 2030. In 2027 China and Vietnam celebrate on February 6 and South Korea on February 7, because the new moon falls at 23:56 in Beijing and 00:56 in Seoul.
+
+**Method.** New moons, the December solstice and leap months calculated in UTC+8, UTC+9 and UTC+7 (Meeus). China's dates agree with the published tables for 1920–2032. Future dates assume today's time zones and calendar rules.
+
+**Source.** Our own calculation.
+
+- [`lunar-new-year-china-korea-vietnam-1976-2100.csv`](data/lunar-new-year-china-korea-vietnam-1976-2100.csv) (125 rows): `china`, `south_korea`, `vietnam` date in each country; `new_moon_utc`; `same_day` yes or no
+
+More: [dreamingzodiac.com/articles/chinese-new-year-2027-year-of-the-fire-goat](https://www.dreamingzodiac.com/articles/chinese-new-year-2027-year-of-the-fire-goat)
+
+<a id="rising-sign-frequency"></a>
+
+## Rising sign frequency by latitude
+
+**Which rising sign is the rarest?** In the northern hemisphere Aries and Pisces: 5.0 % each at 40° north, against 10.6 % for Leo and for Scorpio. At 60° north Aries and Pisces fall to 2.0 %; on the equator every sign has 7.7–8.9 %. In the southern hemisphere Virgo and Libra are the rarest.
+
+**Method.** Oblique ascension of each 30° sign (obliquity 23.436°) as a share of one turn of the Earth, assuming births spread evenly over the day.
+
+**Source.** Our own calculation.
+
+- [`rising-sign-frequency-by-latitude.csv`](data/rising-sign-frequency-by-latitude.csv) (25 rows): `latitude` in degrees, south negative; one column per rising sign, percent of births
+
+More: [dreamingzodiac.com/zodiac/rising-sign-calculator](https://www.dreamingzodiac.com/zodiac/rising-sign-calculator)
+
+<a id="ephemeris"></a>
+
+## Daily ephemeris, 2025–2030
+
+**Where are the planets on a given day?** Geocentric ecliptic longitude (0–360°, tropical zodiac) of the Sun, Moon, Mercury to Pluto and the mean lunar node, every day at 00:00 UTC.
+
+**Method.** Calculated with our own ephemeris and compared with NASA JPL Horizons.
+
+- [`ephemeris-2025.csv`](data/ephemeris-2025.csv), [`ephemeris-2026.csv`](data/ephemeris-2026.csv), [`ephemeris-2027.csv`](data/ephemeris-2027.csv), [`ephemeris-2028.csv`](data/ephemeris-2028.csv), [`ephemeris-2029.csv`](data/ephemeris-2029.csv), [`ephemeris-2030.csv`](data/ephemeris-2030.csv): `date_utc_00h`; longitude of each body in degrees; `…_retro` is `R` when the planet is retrograde
+
+More: [dreamingzodiac.com/ephemeris](https://www.dreamingzodiac.com/ephemeris)
+
 ## Use in Python
 
 ```python
@@ -191,5 +279,10 @@ print(births.sort_values("births_per_day", ascending=False)[["sign", "births_per
 The data sets are free to use, also commercially, under [CC BY 4.0](LICENSE). Please credit Dreaming Zodiac with a link to https://www.dreamingzodiac.com/data, and keep the credit of the original source named in each section.
 
 > Dreaming Zodiac (2026). Dreaming Zodiac Open Data [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25531335
+
+## Changes
+
+- **1.2.0 (2026-12-23):** six new data sets (Mercury retrogrades, zodiac sign dates, birth rates by Chinese zodiac year, Lunar New Year dates, rising sign frequency, daily ephemeris). The Human Design centers were recalculated with a more accurate ephemeris; shares changed by at most 0.2 points.
+- **1.1.0 (2026-12-22):** members of the US Congress by Sun sign and birthday.
 
 Found a mistake? Please open an issue.

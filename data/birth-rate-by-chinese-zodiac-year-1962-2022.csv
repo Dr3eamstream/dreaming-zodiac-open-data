@@ -1,0 +1,611 @@
+place,year,chinese_zodiac_year,births_per_1000,difference_from_neighbouring_years_percent
+China,1962,Tiger,37.01,22.0
+China,1963,Rabbit,43.37,31.4
+China,1964,Dragon,39.14,2.1
+China,1965,Snake,37.88,0.0
+China,1966,Horse,35.05,-4.3
+China,1967,Goat,33.96,-4.8
+China,1968,Monkey,35.59,4.3
+China,1969,Rooster,34.11,2.1
+China,1970,Dog,33.43,2.8
+China,1971,Pig,30.65,-2.1
+China,1972,Rat,29.77,1.9
+China,1973,Ox,27.93,3.2
+China,1974,Tiger,24.82,-1.3
+China,1975,Rabbit,23.01,0.5
+China,1976,Dragon,19.91,-6.3
+China,1977,Snake,18.93,-4.1
+China,1978,Horse,18.25,-2.5
+China,1979,Goat,17.82,-6.6
+China,1980,Monkey,18.21,-8.1
+China,1981,Rooster,20.91,6.5
+China,1982,Dog,22.28,12.5
+China,1983,Pig,20.19,-4.0
+China,1984,Rat,19.9,-7.4
+China,1985,Ox,21.04,-2.0
+China,1986,Tiger,22.43,3.6
+China,1987,Rabbit,23.33,6.7
+China,1988,Dragon,22.37,1.2
+China,1989,Snake,21.58,-0.1
+China,1990,Horse,21.06,2.9
+China,1991,Goat,19.68,-0.4
+China,1992,Monkey,18.27,-4.5
+China,1993,Rooster,18.09,-0.6
+China,1994,Dog,17.7,0.5
+China,1995,Pig,17.12,-1.2
+China,1996,Rat,16.98,1.3
+China,1997,Ox,16.57,3.0
+China,1998,Tiger,15.64,0.5
+China,1999,Rabbit,14.64,-1.8
+China,2000,Dragon,14.03,-0.7
+China,2001,Snake,13.38,-0.8
+China,2002,Horse,12.86,-1.3
+China,2003,Goat,12.41,-2.5
+China,2004,Monkey,12.29,-1.2
+China,2005,Rooster,12.4,1.5
+China,2006,Dog,12.09,-1.2
+China,2007,Pig,12.1,-0.4
+China,2008,Rat,12.14,1.1
+China,2009,Ox,11.95,-3.3
+China,2010,Tiger,11.9,-8.3
+China,2011,Rabbit,13.27,3.2
+China,2012,Dragon,14.57,12.0
+China,2013,Snake,13.03,-2.9
+China,2014,Horse,13.83,4.1
+China,2015,Goat,11.99,-9.6
+China,2016,Monkey,13.57,10.1
+China,2017,Rooster,12.64,8.0
+China,2018,Dog,10.86,-3.8
+China,2019,Pig,10.41,5.3
+China,2020,Rat,8.52,-4.2
+China,2021,Ox,7.52,-6.3
+China,2022,Tiger,6.77,-7.3
+Hong Kong,1962,Tiger,34,0.4
+Hong Kong,1963,Rabbit,33.5,4.9
+Hong Kong,1964,Dragon,30.7,1.6
+Hong Kong,1965,Snake,28.1,-0.7
+Hong Kong,1966,Horse,25.3,-2.9
+Hong Kong,1967,Goat,23.7,-1.7
+Hong Kong,1968,Monkey,21.7,-3.9
+Hong Kong,1969,Rooster,21.3,0.1
+Hong Kong,1970,Dog,20,-2.7
+Hong Kong,1971,Pig,19.7,-1.7
+Hong Kong,1972,Rat,19.5,-0.3
+Hong Kong,1973,Ox,19.4,1.8
+Hong Kong,1974,Tiger,19.1,3.0
+Hong Kong,1975,Rabbit,17.9,-2.5
+Hong Kong,1976,Dragon,17.4,-3.1
+Hong Kong,1977,Snake,17.5,0.9
+Hong Kong,1978,Horse,17.3,0.7
+Hong Kong,1979,Goat,16.8,-2.0
+Hong Kong,1980,Monkey,17,1.0
+Hong Kong,1981,Rooster,16.8,2.1
+Hong Kong,1982,Dog,16.4,2.8
+Hong Kong,1983,Pig,15.6,1.3
+Hong Kong,1984,Rat,14.4,-2.4
+Hong Kong,1985,Ox,14,0.7
+Hong Kong,1986,Tiger,13,-4.4
+Hong Kong,1987,Rabbit,12.6,-4.4
+Hong Kong,1988,Dragon,13.4,7.4
+Hong Kong,1989,Snake,12.3,-1.6
+Hong Kong,1990,Horse,12,-4.0
+Hong Kong,1991,Goat,12,-1.2
+Hong Kong,1992,Monkey,12.3,2.7
+Hong Kong,1993,Rooster,12,1.3
+Hong Kong,1994,Dog,11.9,4.8
+Hong Kong,1995,Pig,11.2,4.4
+Hong Kong,1996,Rat,9.9,-1.7
+Hong Kong,1997,Ox,9.1,-1.6
+Hong Kong,1998,Tiger,8.1,-7.2
+Hong Kong,1999,Rabbit,7.8,-4.0
+Hong Kong,2000,Dragon,8.1,7.3
+Hong Kong,2001,Snake,7.2,-3.7
+Hong Kong,2002,Horse,7.1,-3.4
+Hong Kong,2003,Goat,6.9,-7.7
+Hong Kong,2004,Monkey,7.2,-10.0
+Hong Kong,2005,Rooster,8.4,-0.9
+Hong Kong,2006,Dog,9.6,3.5
+Hong Kong,2007,Pig,10.2,-0.7
+Hong Kong,2008,Rat,11.3,2.3
+Hong Kong,2009,Ox,11.8,-0.8
+Hong Kong,2010,Tiger,12.6,2.0
+Hong Kong,2011,Rabbit,13.5,19.5
+Hong Kong,2012,Dragon,12.8,19.9
+Hong Kong,2013,Snake,8,-25.8
+Hong Kong,2014,Horse,8.6,-7.8
+Hong Kong,2015,Goat,8.2,0.9
+Hong Kong,2016,Monkey,8.3,5.1
+Hong Kong,2017,Rooster,7.6,-1.0
+Hong Kong,2018,Dog,7.2,0.3
+Hong Kong,2019,Pig,7,9.4
+Hong Kong,2020,Rat,5.8,-1.7
+Hong Kong,2021,Ox,5,-7.4
+Hong Kong,2022,Tiger,4.4,-12.4
+Singapore,1962,Tiger,33.7,-2.0
+Singapore,1963,Rabbit,33.2,2.2
+Singapore,1964,Dragon,31.6,1.4
+Singapore,1965,Snake,29.5,-0.6
+Singapore,1966,Horse,28.3,2.7
+Singapore,1967,Goat,25.6,-0.7
+Singapore,1968,Monkey,23.5,-3.9
+Singapore,1969,Rooster,21.8,-6.7
+Singapore,1970,Dog,22.1,-2.5
+Singapore,1971,Pig,22.3,0.2
+Singapore,1972,Rat,23.1,7.7
+Singapore,1973,Ox,22,6.7
+Singapore,1974,Tiger,19.4,-4.8
+Singapore,1975,Rabbit,17.7,-7.6
+Singapore,1976,Dragon,18.7,6.2
+Singapore,1977,Snake,16.5,-6.1
+Singapore,1978,Horse,16.8,-3.9
+Singapore,1979,Goat,17.1,-0.1
+Singapore,1980,Monkey,17.6,2.0
+Singapore,1981,Rooster,17.6,2.8
+Singapore,1982,Dog,17.5,2.9
+Singapore,1983,Pig,16.3,-4.4
+Singapore,1984,Rat,16.5,1.2
+Singapore,1985,Ox,16.6,3.4
+Singapore,1986,Tiger,14.8,-14.8
+Singapore,1987,Rabbit,16.6,-3.3
+Singapore,1988,Dragon,19.8,18.0
+Singapore,1989,Snake,17.5,-2.4
+Singapore,1990,Horse,18.2,2.2
+Singapore,1991,Goat,17.1,-1.3
+Singapore,1992,Monkey,16.8,-1.6
+Singapore,1993,Rooster,16.8,2.3
+Singapore,1994,Dog,16.2,0.6
+Singapore,1995,Pig,15.6,-0.5
+Singapore,1996,Rat,15.2,2.4
+Singapore,1997,Ox,14.5,2.3
+Singapore,1998,Tiger,13.1,-6.8
+Singapore,1999,Rabbit,12.8,-3.6
+Singapore,2000,Dragon,13.7,11.6
+Singapore,2001,Snake,11.8,-2.5
+Singapore,2002,Horse,11.4,-1.5
+Singapore,2003,Goat,10.5,-3.9
+Singapore,2004,Monkey,10.3,-2.8
+Singapore,2005,Rooster,10.2,-1.4
+Singapore,2006,Dog,10.3,0.5
+Singapore,2007,Pig,10.3,1.5
+Singapore,2008,Rat,10.2,2.5
+Singapore,2009,Ox,9.9,0.8
+Singapore,2010,Tiger,9.3,-6.3
+Singapore,2011,Rabbit,9.5,-1.6
+Singapore,2012,Dragon,10.1,6.6
+Singapore,2013,Snake,9.3,-4.9
+Singapore,2014,Horse,9.8,1.8
+Singapore,2015,Goat,9.7,3.7
+Singapore,2016,Monkey,9.4,1.1
+Singapore,2017,Rooster,8.9,-3.0
+Singapore,2018,Dog,8.8,-1.1
+Singapore,2019,Pig,8.8,1.1
+Singapore,2020,Rat,8.5,-0.3
+Singapore,2021,Ox,8.6,5.5
+Singapore,2022,Tiger,7.9,-0.9
+South Korea,1962,Tiger,38.974,0.4
+South Korea,1963,Rabbit,37.194,0.0
+South Korea,1964,Dragon,35.174,-1.4
+South Korea,1965,Snake,33.754,-1.2
+South Korea,1966,Horse,32.787,-0.0
+South Korea,1967,Goat,31.529,-1.2
+South Korea,1968,Monkey,30.743,-2.3
+South Korea,1969,Rooster,30.318,-2.7
+South Korea,1970,Dog,31.2,3.4
+South Korea,1971,Pig,31.2,5.6
+South Korea,1972,Rat,28.4,-3.2
+South Korea,1973,Ox,28.3,2.0
+South Korea,1974,Tiger,26.6,2.6
+South Korea,1975,Rabbit,24.8,-0.6
+South Korea,1976,Dragon,22.2,-5.9
+South Korea,1977,Snake,22.7,0.6
+South Korea,1978,Horse,20.3,-10.3
+South Korea,1979,Goat,23,4.5
+South Korea,1980,Monkey,22.6,3.6
+South Korea,1981,Rooster,22.4,3.6
+South Korea,1982,Dog,21.6,6.7
+South Korea,1983,Pig,19.3,0.5
+South Korea,1984,Rat,16.7,-7.7
+South Korea,1985,Ox,16.1,-3.0
+South Korea,1986,Tiger,15.4,-2.1
+South Korea,1987,Rabbit,15,-2.8
+South Korea,1988,Dragon,15.1,-0.5
+South Korea,1989,Snake,15.1,-2.1
+South Korea,1990,Horse,15.2,-3.9
+South Korea,1991,Goat,16.4,4.1
+South Korea,1992,Monkey,16.7,5.0
+South Korea,1993,Rooster,16,-1.2
+South Korea,1994,Dog,16,0.9
+South Korea,1995,Pig,15.7,2.1
+South Korea,1996,Rat,15,0.2
+South Korea,1997,Ox,14.5,0.7
+South Korea,1998,Tiger,13.7,-2.5
+South Korea,1999,Rabbit,13.2,-1.1
+South Korea,2000,Dragon,13.5,10.4
+South Korea,2001,Snake,11.7,-0.8
+South Korea,2002,Horse,10.3,-8.8
+South Korea,2003,Goat,10.2,0.0
+South Korea,2004,Monkey,9.8,1.3
+South Korea,2005,Rooster,9,-8.4
+South Korea,2006,Dog,9.2,-3.9
+South Korea,2007,Pig,10.1,10.4
+South Korea,2008,Rat,9.4,-0.3
+South Korea,2009,Ox,9,-6.0
+South Korea,2010,Tiger,9.4,0.5
+South Korea,2011,Rabbit,9.4,2.7
+South Korea,2012,Dragon,9.6,6.7
+South Korea,2013,Snake,8.6,-5.0
+South Korea,2014,Horse,8.6,-0.9
+South Korea,2015,Goat,8.6,7.2
+South Korea,2016,Monkey,7.9,3.3
+South Korea,2017,Rooster,7,-2.8
+South Korea,2018,Dog,6.4,-1.9
+South Korea,2019,Pig,5.9,-0.8
+South Korea,2020,Rat,5.3,-4.9
+South Korea,2021,Ox,5.1,-1.0
+South Korea,2022,Tiger,4.9,0.0
+Vietnam,1962,Tiger,39.972,2.7
+Vietnam,1963,Rabbit,39.952,5.7
+Vietnam,1964,Dragon,38.561,1.2
+Vietnam,1965,Snake,37.087,-0.1
+Vietnam,1966,Horse,35.441,-2.5
+Vietnam,1967,Goat,34.575,-3.2
+Vietnam,1968,Monkey,35.221,0.4
+Vietnam,1969,Rooster,35.077,-0.3
+Vietnam,1970,Dog,35.187,-1.1
+Vietnam,1971,Pig,35.679,-0.6
+Vietnam,1972,Rat,36.371,1.6
+Vietnam,1973,Ox,36.891,3.5
+Vietnam,1974,Tiger,35.484,-0.9
+Vietnam,1975,Rabbit,35.086,-1.0
+Vietnam,1976,Dragon,34.852,0.0
+Vietnam,1977,Snake,34.558,-0.0
+Vietnam,1978,Horse,34.253,0.0
+Vietnam,1979,Goat,34.062,0.4
+Vietnam,1980,Monkey,33.499,-1.0
+Vietnam,1981,Rooster,33.428,-0.8
+Vietnam,1982,Dog,33.584,0.3
+Vietnam,1983,Pig,33.68,1.7
+Vietnam,1984,Rat,33.319,2.4
+Vietnam,1985,Ox,32.195,1.4
+Vietnam,1986,Tiger,30.717,-0.5
+Vietnam,1987,Rabbit,29.23,-3.1
+Vietnam,1988,Dragon,28.713,-2.6
+Vietnam,1989,Snake,29.041,0.7
+Vietnam,1990,Horse,28.896,1.8
+Vietnam,1991,Goat,28.489,2.3
+Vietnam,1992,Monkey,27.342,1.3
+Vietnam,1993,Rooster,26.094,1.3
+Vietnam,1994,Dog,24.452,0.7
+Vietnam,1995,Pig,22.727,-0.2
+Vietnam,1996,Rat,21.012,-1.1
+Vietnam,1997,Ox,19.573,-1.6
+Vietnam,1998,Tiger,18.254,-4.2
+Vietnam,1999,Rabbit,17.591,-4.9
+Vietnam,2000,Dragon,18.018,0.0
+Vietnam,2001,Snake,18.123,0.9
+Vietnam,2002,Horse,18.095,0.1
+Vietnam,2003,Goat,18.151,1.4
+Vietnam,2004,Monkey,17.996,1.6
+Vietnam,2005,Rooster,17.369,-2.1
+Vietnam,2006,Dog,17.249,-2.2
+Vietnam,2007,Pig,17.537,0.5
+Vietnam,2008,Rat,17.664,1.3
+Vietnam,2009,Ox,17.528,-0.1
+Vietnam,2010,Tiger,17.409,-1.5
+Vietnam,2011,Rabbit,17.588,-0.5
+Vietnam,2012,Dragon,17.892,0.0
+Vietnam,2013,Snake,17.888,-1.5
+Vietnam,2014,Horse,18.671,4.3
+Vietnam,2015,Goat,18.498,4.8
+Vietnam,2016,Monkey,17.313,-0.2
+Vietnam,2017,Rooster,16.764,0.4
+Vietnam,2018,Dog,15.438,-4.7
+Vietnam,2019,Pig,15.513,-0.2
+Vietnam,2020,Rat,15.234,1.6
+Vietnam,2021,Ox,14.735,0.2
+Vietnam,2022,Tiger,14.272,-0.2
+Japan,1962,Tiger,17,-1.6
+Japan,1963,Rabbit,17.3,-1.4
+Japan,1964,Dragon,17.7,6.3
+Japan,1965,Snake,18.6,9.3
+Japan,1966,Horse,13.7,-26.2
+Japan,1967,Goat,19.4,11.8
+Japan,1968,Monkey,18.6,5.7
+Japan,1969,Rooster,18.5,-2.6
+Japan,1970,Dog,18.8,-0.5
+Japan,1971,Pig,19.2,1.1
+Japan,1972,Rat,19.3,1.6
+Japan,1973,Ox,19.4,4.6
+Japan,1974,Tiger,18.6,3.2
+Japan,1975,Rabbit,17.1,-2.0
+Japan,1976,Dragon,16.3,-1.4
+Japan,1977,Snake,15.5,-0.8
+Japan,1978,Horse,14.9,0.0
+Japan,1979,Goat,14.2,-0.4
+Japan,1980,Monkey,13.6,-0.9
+Japan,1981,Rooster,13,-2.4
+Japan,1982,Dog,12.8,-1.2
+Japan,1983,Pig,12.7,1.2
+Japan,1984,Rat,12.5,2.5
+Japan,1985,Ox,11.9,-0.2
+Japan,1986,Tiger,11.4,-1.5
+Japan,1987,Rabbit,11.1,0.2
+Japan,1988,Dragon,10.8,1.2
+Japan,1989,Snake,10.2,-2.4
+Japan,1990,Horse,10,-1.7
+Japan,1991,Goat,9.9,0.0
+Japan,1992,Monkey,9.8,-0.8
+Japan,1993,Rooster,9.6,-2.3
+Japan,1994,Dog,10,3.4
+Japan,1995,Pig,9.6,-1.0
+Japan,1996,Rat,9.7,0.3
+Japan,1997,Ox,9.5,-0.8
+Japan,1998,Tiger,9.6,0.8
+Japan,1999,Rabbit,9.4,-0.8
+Japan,2000,Dragon,9.5,1.3
+Japan,2001,Snake,9.3,0.5
+Japan,2002,Horse,9.2,0.8
+Japan,2003,Goat,8.9,-0.3
+Japan,2004,Monkey,8.8,0.0
+Japan,2005,Rooster,8.4,-4.0
+Japan,2006,Dog,8.7,0.9
+Japan,2007,Pig,8.6,0.3
+Japan,2008,Rat,8.7,1.5
+Japan,2009,Ox,8.5,-0.3
+Japan,2010,Tiger,8.5,0.9
+Japan,2011,Rabbit,8.3,-0.6
+Japan,2012,Dragon,8.2,-0.6
+Japan,2013,Snake,8.2,0.9
+Japan,2014,Horse,8,-0.6
+Japan,2015,Goat,8,1.3
+Japan,2016,Monkey,7.8,0.6
+Japan,2017,Rooster,7.6,0.7
+Japan,2018,Dog,7.4,1.4
+Japan,2019,Pig,7,-1.4
+Japan,2020,Rat,6.8,-0.4
+Japan,2021,Ox,6.6,1.1
+Japan,2022,Tiger,6.3,0.4
+Malaysia,1962,Tiger,41.34,0.5
+Malaysia,1963,Rabbit,40.389,0.7
+Malaysia,1964,Dragon,39.133,0.4
+Malaysia,1965,Snake,37.738,-0.0
+Malaysia,1966,Horse,36.376,-0.7
+Malaysia,1967,Goat,35.116,-1.5
+Malaysia,1968,Monkey,34.48,-0.9
+Malaysia,1969,Rooster,34.031,-0.3
+Malaysia,1970,Dog,33.717,0.4
+Malaysia,1971,Pig,33.162,-0.4
+Malaysia,1972,Rat,32.714,-0.8
+Malaysia,1973,Ox,32.676,0.4
+Malaysia,1974,Tiger,32.349,0.3
+Malaysia,1975,Rabbit,31.963,-0.1
+Malaysia,1976,Dragon,31.684,0.1
+Malaysia,1977,Snake,31.32,-0.2
+Malaysia,1978,Horse,31.023,-0.3
+Malaysia,1979,Goat,30.802,-0.5
+Malaysia,1980,Monkey,30.694,-0.5
+Malaysia,1981,Rooster,30.758,0.0
+Malaysia,1982,Dog,30.781,0.3
+Malaysia,1983,Pig,30.726,0.6
+Malaysia,1984,Rat,30.583,1.1
+Malaysia,1985,Ox,30.083,1.2
+Malaysia,1986,Tiger,29.352,0.6
+Malaysia,1987,Rabbit,28.275,-0.3
+Malaysia,1988,Dragon,27.767,0.9
+Malaysia,1989,Snake,26.25,-3.5
+Malaysia,1990,Horse,26.219,-2.3
+Malaysia,1991,Goat,26.513,0.0
+Malaysia,1992,Monkey,26.793,1.0
+Malaysia,1993,Rooster,26.757,0.8
+Malaysia,1994,Dog,26.59,0.4
+Malaysia,1995,Pig,26.3,0.4
+Malaysia,1996,Rat,26.07,1.6
+Malaysia,1997,Ox,25.401,1.1
+Malaysia,1998,Tiger,24.378,-0.3
+Malaysia,1999,Rabbit,23.765,1.4
+Malaysia,2000,Dragon,22.603,0.9
+Malaysia,2001,Snake,21.401,-0.5
+Malaysia,2002,Horse,20.089,-2.3
+Malaysia,2003,Goat,19.55,0.1
+Malaysia,2004,Monkey,18.682,-0.3
+Malaysia,2005,Rooster,17.94,-1.3
+Malaysia,2006,Dog,17.395,-2.1
+Malaysia,2007,Pig,17.091,-2.3
+Malaysia,2008,Rat,17.356,1.1
+Malaysia,2009,Ox,17.29,0.9
+Malaysia,2010,Tiger,16.906,-1.8
+Malaysia,2011,Rabbit,17.186,1.2
+Malaysia,2012,Dragon,17.002,0.6
+Malaysia,2013,Snake,16.761,-0.3
+Malaysia,2014,Horse,16.724,1.5
+Malaysia,2015,Goat,16.336,1.1
+Malaysia,2016,Monkey,15.789,-0.1
+Malaysia,2017,Rooster,15.329,0.2
+Malaysia,2018,Dog,14.808,0.8
+Malaysia,2019,Pig,14.233,1.8
+Malaysia,2020,Rat,13.393,-0.5
+Malaysia,2021,Ox,12.385,-5.5
+Malaysia,2022,Tiger,12.394,-1.9
+Thailand,1962,Tiger,43.397,0.1
+Thailand,1963,Rabbit,43.23,0.6
+Thailand,1964,Dragon,42.764,0.4
+Thailand,1965,Snake,42.229,0.3
+Thailand,1966,Horse,41.577,0.5
+Thailand,1967,Goat,40.772,0.8
+Thailand,1968,Monkey,39.745,1.0
+Thailand,1969,Rooster,38.297,0.2
+Thailand,1970,Dog,36.729,-0.9
+Thailand,1971,Pig,35.606,-0.5
+Thailand,1972,Rat,34.67,0.4
+Thailand,1973,Ox,33.512,0.3
+Thailand,1974,Tiger,32.27,-0.0
+Thailand,1975,Rabbit,31.095,0.1
+Thailand,1976,Dragon,29.846,-0.0
+Thailand,1977,Snake,28.588,-0.7
+Thailand,1978,Horse,27.455,-1.5
+Thailand,1979,Goat,26.79,-0.6
+Thailand,1980,Monkey,26.279,0.8
+Thailand,1981,Rooster,25.532,1.3
+Thailand,1982,Dog,24.457,0.4
+Thailand,1983,Pig,23.304,-0.8
+Thailand,1984,Rat,22.33,-1.5
+Thailand,1985,Ox,21.651,-1.2
+Thailand,1986,Tiger,21.281,0.2
+Thailand,1987,Rabbit,20.721,-0.5
+Thailand,1988,Dragon,20.243,-1.0
+Thailand,1989,Snake,20.149,0.7
+Thailand,1990,Horse,19.622,-0.7
+Thailand,1991,Goat,19.452,0.1
+Thailand,1992,Monkey,19.19,0.9
+Thailand,1993,Rooster,18.744,0.6
+Thailand,1994,Dog,18.238,0.1
+Thailand,1995,Pig,17.676,-0.5
+Thailand,1996,Rat,17.254,-0.0
+Thailand,1997,Ox,16.83,0.8
+Thailand,1998,Tiger,16.277,0.6
+Thailand,1999,Rabbit,15.585,-0.7
+Thailand,2000,Dragon,15.027,-1.2
+Thailand,2001,Snake,14.665,-0.6
+Thailand,2002,Horse,14.335,-0.4
+Thailand,2003,Goat,14.053,-0.2
+Thailand,2004,Monkey,13.82,0.4
+Thailand,2005,Rooster,13.488,-0.1
+Thailand,2006,Dog,13.208,0.1
+Thailand,2007,Pig,12.926,0.6
+Thailand,2008,Rat,12.525,-0.5
+Thailand,2009,Ox,12.188,-1.3
+Thailand,2010,Tiger,12.009,-0.8
+Thailand,2011,Rabbit,11.943,1.0
+Thailand,2012,Dragon,11.758,1.6
+Thailand,2013,Snake,11.367,0.5
+Thailand,2014,Horse,10.95,-0.1
+Thailand,2015,Goat,10.594,0.4
+Thailand,2016,Monkey,10.111,-0.7
+Thailand,2017,Rooster,9.765,-0.3
+Thailand,2018,Dog,9.4,-0.3
+Thailand,2019,Pig,9.056,-0.8
+Thailand,2020,Rat,8.792,-0.6
+Thailand,2021,Ox,8.544,-0.9
+Thailand,2022,Tiger,8.38,-0.5
+United States,1962,Tiger,22.4,-0.2
+United States,1963,Rabbit,21.7,0.7
+United States,1964,Dragon,21.1,3.1
+United States,1965,Snake,19.4,-1.8
+United States,1966,Horse,18.4,-3.0
+United States,1967,Goat,17.8,-2.9
+United States,1968,Monkey,17.6,-2.9
+United States,1969,Rooster,17.9,0.8
+United States,1970,Dog,18.4,7.8
+United States,1971,Pig,17.2,3.1
+United States,1972,Rat,15.6,-4.3
+United States,1973,Ox,14.8,-4.8
+United States,1974,Tiger,14.8,-0.7
+United States,1975,Rabbit,14.6,-1.5
+United States,1976,Dragon,14.6,-1.8
+United States,1977,Snake,15.1,1.0
+United States,1978,Horse,15,-2.0
+United States,1979,Goat,15.6,1.0
+United States,1980,Monkey,15.9,2.1
+United States,1981,Rooster,15.8,0.3
+United States,1982,Dog,15.9,1.1
+United States,1983,Pig,15.6,-1.1
+United States,1984,Rat,15.6,-0.8
+United States,1985,Ox,15.8,1.1
+United States,1986,Tiger,15.6,-1.1
+United States,1987,Rabbit,15.7,-1.6
+United States,1988,Dragon,16,-0.6
+United States,1989,Snake,16.4,1.5
+United States,1990,Horse,16.7,3.7
+United States,1991,Goat,16.2,0.8
+United States,1992,Monkey,15.8,-0.2
+United States,1993,Rooster,15.4,0.0
+United States,1994,Dog,15,-0.3
+United States,1995,Pig,14.6,-1.0
+United States,1996,Rat,14.4,-0.9
+United States,1997,Ox,14.2,-1.2
+United States,1998,Tiger,14.3,0.0
+United States,1999,Rabbit,14.2,-0.4
+United States,2000,Dragon,14.4,1.8
+United States,2001,Snake,14.1,-0.5
+United States,2002,Horse,14,-1.1
+United States,2003,Goat,14.1,0.5
+United States,2004,Monkey,14,-0.7
+United States,2005,Rooster,14,-1.2
+United States,2006,Dog,14.3,1.6
+United States,2007,Pig,14.3,2.5
+United States,2008,Rat,14,1.6
+United States,2009,Ox,13.5,0.0
+United States,2010,Tiger,13,-1.5
+United States,2011,Rabbit,12.7,-1.4
+United States,2012,Dragon,12.6,-0.4
+United States,2013,Snake,12.4,-1.2
+United States,2014,Horse,12.5,0.8
+United States,2015,Goat,12.4,1.4
+United States,2016,Monkey,12.2,1.0
+United States,2017,Rooster,11.8,-0.8
+United States,2018,Dog,11.6,0.2
+United States,2019,Pig,11.4,0.7
+United States,2020,Rat,10.9,-3.1
+United States,2021,Ox,11,0.0
+United States,2022,Tiger,11,1.9
+World,1962,Tiger,35.1632,4.4
+World,1963,Rabbit,36.3475,6.8
+World,1964,Dragon,35.1868,0.9
+World,1965,Snake,34.5167,-0.1
+World,1966,Horse,33.4764,-1.7
+World,1967,Goat,33.1903,-1.0
+World,1968,Monkey,33.3168,0.9
+World,1969,Rooster,32.8207,0.3
+World,1970,Dog,32.5684,0.7
+World,1971,Pig,31.8387,-0.1
+World,1972,Rat,31.3785,0.4
+World,1973,Ox,30.7438,0.5
+World,1974,Tiger,29.8917,-0.2
+World,1975,Rabbit,29.2262,-0.2
+World,1976,Dragon,28.4283,-1.1
+World,1977,Snake,28.0437,-0.9
+World,1978,Horse,27.7824,-0.7
+World,1979,Goat,27.705,-0.9
+World,1980,Monkey,27.7821,-1.0
+World,1981,Rooster,28.2486,1.0
+World,1982,Dog,28.4684,2.1
+World,1983,Pig,27.891,-0.4
+World,1984,Rat,27.6431,-1.0
+World,1985,Ox,27.6368,-0.3
+World,1986,Tiger,27.7175,0.8
+World,1987,Rabbit,27.6106,1.2
+World,1988,Dragon,27.1503,0.3
+World,1989,Snake,26.6686,0.0
+World,1990,Horse,26.258,0.6
+World,1991,Goat,25.6372,0.1
+World,1992,Monkey,24.9556,-0.8
+World,1993,Rooster,24.5636,-0.3
+World,1994,Dog,24.1894,-0.0
+World,1995,Pig,23.7861,-0.2
+World,1996,Rat,23.4724,0.1
+World,1997,Ox,23.1335,0.3
+World,1998,Tiger,22.7078,-0.2
+World,1999,Rabbit,22.2991,-0.5
+World,2000,Dragon,22.0782,0.2
+World,2001,Snake,21.7495,0.1
+World,2002,Horse,21.4173,-0.3
+World,2003,Goat,21.1411,-0.4
+World,2004,Monkey,20.9562,-0.2
+World,2005,Rooster,20.789,-0.2
+World,2006,Dog,20.6401,-0.3
+World,2007,Pig,20.5675,-0.1
+World,2008,Rat,20.5217,0.4
+World,2009,Ox,20.3616,-0.2
+World,2010,Tiger,20.1885,-1.0
+World,2011,Rabbit,20.301,0.5
+World,2012,Dragon,20.4148,1.9
+World,2013,Snake,19.8667,-0.3
+World,2014,Horse,19.7723,0.3
+World,2015,Goat,19.2532,-0.9
+World,2016,Monkey,19.2926,1.6
+World,2017,Rooster,18.7564,0.6
+World,2018,Dog,18.1941,-0.3
+World,2019,Pig,17.8037,0.4
+World,2020,Rat,17.1497,-1.2
+World,2021,Ox,16.8441,-0.7
+World,2022,Tiger,16.5581,-0.5
