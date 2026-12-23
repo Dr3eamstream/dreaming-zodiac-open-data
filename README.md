@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25531335.svg)](https://doi.org/10.5281/zenodo.25531335)
 
-Eighteen documented data sets about birthdays, zodiac signs, the Moon, Mercury retrogrades, planet positions, Lunar New Year, dreams and the next two total solar eclipses. They come from studies published on [Dreaming Zodiac](https://www.dreamingzodiac.com/data), and every file is plain CSV (UTF-8, comma separated, one header row).
+Twenty documented data sets about birthdays, zodiac signs, the Moon, Mercury retrogrades, planet positions, Lunar New Year, dreams and the next two total solar eclipses. They come from studies published on [Dreaming Zodiac](https://www.dreamingzodiac.com/data), and every file is plain CSV (UTF-8, comma separated, one header row).
 
 Several of them test popular beliefs, and some of the answers are "no": Nobel laureates are spread over the zodiac signs as chance would have it, and the full moon barely changes the number of births. Astrology and numerology are cultural traditions; nothing here is evidence that they predict anything.
 
@@ -25,6 +25,8 @@ Several of them test popular beliefs, and some of the answers are "no": Nobel la
 | [Is Lunar New Year on the same day in China, Korea and Vietnam?](#lunar-new-year-dates) | Usually. From 1976 to 2050 the dates differ in only seven years: 1985, 1988, 1997, 2007, 2027, 2028 and 2030. In 2027 China and Vietnam celebrate on February 6 and South Korea on February 7, because the new moon falls at 23:56 in Beijing and 00:56 in Seoul. | [CSV](data/lunar-new-year-china-korea-vietnam-1976-2100.csv) |
 | [Which rising sign is the rarest?](#rising-sign-frequency) | In the northern hemisphere Aries and Pisces: 5.0 % each at 40° north, against 10.6 % for Leo and for Scorpio. | [CSV](data/rising-sign-frequency-by-latitude.csv) |
 | [How often is the Moon void of course, and for how long?](#void-of-course-moon) | 15.7 % of the time: 32,244 periods in 201 years, half of them shorter than 6.3 hours. | [CSV](data/void-of-course-moon-1900-2100.csv), [by year](data/void-of-course-moon-by-year-1900-2100.csv) |
+| [Is the most common zodiac sign the same in every country?](#europe-births) | No: Cancer and Leo are practically level in Europe, Leo leads in the US, and Aries led in Sweden and Norway in 1960–1979. | [CSV](data/europe-births-by-zodiac-sign.csv) |
+| [Which name number is the most common?](#name-numbers) | 3, with 14.04 % of 348 million Americans; 2 is the rarest. | [CSV](data/first-name-numbers-us-1880-2017.csv) |
 | [Where are the planets on a given day?](#ephemeris) | Daily positions of the Sun, Moon, planets and mean lunar node for 1930–2030. | [2025](data/ephemeris-2025.csv), [2026](data/ephemeris-2026.csv), [2027](data/ephemeris-2027.csv), [2028](data/ephemeris-2028.csv), [2029](data/ephemeris-2029.csv), [2030](data/ephemeris-2030.csv), [1930–2024](data/ephemeris-archive) |
 
 <a id="zodiac-births"></a>
@@ -270,6 +272,30 @@ More: [dreamingzodiac.com/zodiac/rising-sign-calculator](https://www.dreamingzod
 
 More: [dreamingzodiac.com/lunar/void-of-course-moon](https://www.dreamingzodiac.com/lunar/void-of-course-moon)
 
+<a id="europe-births"></a>
+
+## Births by zodiac sign in 37 European and neighbouring countries
+
+**Is the most common zodiac sign the same in every country?** No. Cancer (9.08 %) and Leo (9.05 %) are practically level overall and Sagittarius is the rarest (7.64 %). In Sweden and Norway Aries led in 1960–1979.
+
+**Method.** Eurostat's births by month (`demo_fmonth`) were split between the two signs of each month by the hours the Sun spent in each that year. On US daily data the method is within 0.05 points, except Scorpio (−0.10) and Capricorn (+0.18). Source: Eurostat, reuse authorised with acknowledgement.
+
+- [`europe-births-by-zodiac-sign.csv`](data/europe-births-by-zodiac-sign.csv): `country`, `period`, `births` in the period, `sign`, `share_pct`; the last ten reported years, and the years before 1980 where there are at least ten
+
+More: [dreamingzodiac.com/articles/most-common-zodiac-signs-birth-data](https://www.dreamingzodiac.com/articles/most-common-zodiac-signs-birth-data#europe)
+
+<a id="name-numbers"></a>
+
+## Numerology numbers of US first names, 1880–2017
+
+**Which name number is the most common?** 3 (14.04 % of 348 million people); 2 is the rarest (4.61 %). The master numbers 11, 22 and 33 together cover 19 %.
+
+**Method.** Every first name in the Social Security data (R package [babynames](https://github.com/hadley/babynames), CC0) was given its Pythagorean numbers, keeping 11, 22 and 33, and weighted by the number of people. Names given to fewer than five children in a year are not in the source.
+
+- [`first-name-numbers-us-1880-2017.csv`](data/first-name-numbers-us-1880-2017.csv): `number`, `name_number_pct`, `women_pct`, `men_pct`, `soul_urge_pct`, `personality_pct`, `most_common_names`
+
+More: [dreamingzodiac.com/numerology/name-calculator](https://www.dreamingzodiac.com/numerology/name-calculator#how-common)
+
 <a id="ephemeris"></a>
 
 ## Daily ephemeris, 1930–2030
@@ -301,6 +327,8 @@ The data sets are free to use, also commercially, under [CC BY 4.0](LICENSE). Pl
 
 ## Changes
 
+- **1.4.0 (2026-12-23):** births by zodiac sign in 37 European and neighbouring countries; numerology numbers of US first names.
+- **1.3.0 (2026-12-23):** void-of-course Moon 1900–2100, all 395 towns in the 2027 path of totality, daily ephemeris 1930–2024.
 - **1.2.0 (2026-12-23):** six new data sets (Mercury retrogrades, zodiac sign dates, birth rates by Chinese zodiac year, Lunar New Year dates, rising sign frequency, daily ephemeris). The Human Design centers were recalculated with a more accurate ephemeris; shares changed by at most 0.2 points.
 - **1.1.0 (2026-12-22):** members of the US Congress by Sun sign and birthday.
 
