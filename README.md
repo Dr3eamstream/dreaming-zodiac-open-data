@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25531335.svg)](https://doi.org/10.5281/zenodo.25531335)
 
-Seventeen small, documented data sets about birthdays, zodiac signs, the Moon, Mercury retrogrades, planet positions, Lunar New Year, dreams and the next two total solar eclipses. They come from studies published on [Dreaming Zodiac](https://www.dreamingzodiac.com/data), and every file is plain CSV (UTF-8, comma separated, one header row).
+Eighteen documented data sets about birthdays, zodiac signs, the Moon, Mercury retrogrades, planet positions, Lunar New Year, dreams and the next two total solar eclipses. They come from studies published on [Dreaming Zodiac](https://www.dreamingzodiac.com/data), and every file is plain CSV (UTF-8, comma separated, one header row).
 
 Several of them test popular beliefs, and some of the answers are "no": Nobel laureates are spread over the zodiac signs as chance would have it, and the full moon barely changes the number of births. Astrology and numerology are cultural traditions; nothing here is evidence that they predict anything.
 
@@ -24,7 +24,8 @@ Several of them test popular beliefs, and some of the answers are "no": Nobel la
 | [Are fewer babies born in the Year of the Goat?](#goat-year-births) | In China, yes: the birth rate was below the surrounding years in all five Goat years from 1967 to 2015, by 4.8 % on average, the lowest of the twelve animals. | [CSV](data/birth-rate-by-chinese-zodiac-year-1962-2022.csv) |
 | [Is Lunar New Year on the same day in China, Korea and Vietnam?](#lunar-new-year-dates) | Usually. From 1976 to 2050 the dates differ in only seven years: 1985, 1988, 1997, 2007, 2027, 2028 and 2030. In 2027 China and Vietnam celebrate on February 6 and South Korea on February 7, because the new moon falls at 23:56 in Beijing and 00:56 in Seoul. | [CSV](data/lunar-new-year-china-korea-vietnam-1976-2100.csv) |
 | [Which rising sign is the rarest?](#rising-sign-frequency) | In the northern hemisphere Aries and Pisces: 5.0 % each at 40° north, against 10.6 % for Leo and for Scorpio. | [CSV](data/rising-sign-frequency-by-latitude.csv) |
-| [Where are the planets on a given day?](#ephemeris) | Daily positions of the Sun, Moon, planets and mean lunar node for 2025–2030. | [2025](data/ephemeris-2025.csv), [2026](data/ephemeris-2026.csv), [2027](data/ephemeris-2027.csv), [2028](data/ephemeris-2028.csv), [2029](data/ephemeris-2029.csv), [2030](data/ephemeris-2030.csv) |
+| [How often is the Moon void of course, and for how long?](#void-of-course-moon) | 15.7 % of the time: 32,244 periods in 201 years, half of them shorter than 6.3 hours. | [CSV](data/void-of-course-moon-1900-2100.csv), [by year](data/void-of-course-moon-by-year-1900-2100.csv) |
+| [Where are the planets on a given day?](#ephemeris) | Daily positions of the Sun, Moon, planets and mean lunar node for 1930–2030. | [2025](data/ephemeris-2025.csv), [2026](data/ephemeris-2026.csv), [2027](data/ephemeris-2027.csv), [2028](data/ephemeris-2028.csv), [2029](data/ephemeris-2029.csv), [2030](data/ephemeris-2030.csv), [1930–2024](data/ephemeris-archive) |
 
 <a id="zodiac-births"></a>
 
@@ -136,6 +137,7 @@ Full study: [dreamingzodiac.com/articles/birth-chart-without-birth-time](https:/
 **Source.** NASA Besselian elements (F. Espenak); populations from [GeoNames](https://www.geonames.org/) (CC BY 4.0).
 
 - [`total-solar-eclipse-2027-population.csv`](data/total-solar-eclipse-2027-population.csv) (35 rows): `level` country, city or near miss; `people` living in totality; `totality_seconds`; `sun_altitude_deg`; `pct_sun_covered`
+- [`total-solar-eclipse-2027-towns.csv`](data/total-solar-eclipse-2027-towns.csv) (395 rows): every town in totality with coordinates, time zone, population, local start and end times, `totality_seconds` and `sun_altitude_deg`
 
 Full study: [dreamingzodiac.com/articles/solar-eclipse-2027-who-will-see-it](https://www.dreamingzodiac.com/articles/solar-eclipse-2027-who-will-see-it)
 
@@ -253,15 +255,32 @@ More: [dreamingzodiac.com/articles/chinese-new-year-2027-year-of-the-fire-goat](
 
 More: [dreamingzodiac.com/zodiac/rising-sign-calculator](https://www.dreamingzodiac.com/zodiac/rising-sign-calculator)
 
+<a id="void-of-course-moon"></a>
+
+## Every void-of-course Moon, 1900–2100
+
+**How often is the Moon void of course, and for how long?** The Moon is void of course 15.7 % of the time: 32,244 periods in 201 years, half of them shorter than 6.3 hours. The yearly share runs from 6.2 % (1911) to 26.4 % (2013); the longest single period was 57.3 hours in June 2001.
+
+**Method.** From the Moon's last exact conjunction, sextile, square, trine or opposition to the Sun or a planet (Mercury to Pluto) until it enters the next sign. Checked against NASA JPL Horizons daily positions for 1930–2024: 99.9 % of periods match within 10 minutes. The rest are cases where the last aspect falls within about three minutes of the sign change.
+
+**Source.** Our own calculation.
+
+- [`void-of-course-moon-1900-2100.csv`](data/void-of-course-moon-1900-2100.csv) (32,244 rows): `void_start_utc`, `void_end_utc`; `hours` length; `moon_sign`, `next_sign`; `last_aspect` and `to` the aspect and body that open the period (empty when the Moon makes no aspect in the sign)
+- [`void-of-course-moon-by-year-1900-2100.csv`](data/void-of-course-moon-by-year-1900-2100.csv) (201 rows): `void_periods`, `void_hours`, `pct_of_year`, `longest_hours`, `periods_over_24h`; a period counts in the year it ends
+
+More: [dreamingzodiac.com/lunar/void-of-course-moon](https://www.dreamingzodiac.com/lunar/void-of-course-moon)
+
 <a id="ephemeris"></a>
 
-## Daily ephemeris, 2025–2030
+## Daily ephemeris, 1930–2030
 
 **Where are the planets on a given day?** Geocentric ecliptic longitude (0–360°, tropical zodiac) of the Sun, Moon, Mercury to Pluto and the mean lunar node, every day at 00:00 UTC.
 
 **Method.** Calculated with our own ephemeris and compared with NASA JPL Horizons.
 
 - [`ephemeris-2025.csv`](data/ephemeris-2025.csv), [`ephemeris-2026.csv`](data/ephemeris-2026.csv), [`ephemeris-2027.csv`](data/ephemeris-2027.csv), [`ephemeris-2028.csv`](data/ephemeris-2028.csv), [`ephemeris-2029.csv`](data/ephemeris-2029.csv), [`ephemeris-2030.csv`](data/ephemeris-2030.csv): `date_utc_00h`; longitude of each body in degrees; `…_retro` is `R` when the planet is retrograde
+
+- [`data/ephemeris-archive`](data/ephemeris-archive): one file per year, 1930–2024, taken from NASA JPL Horizons, same columns
 
 More: [dreamingzodiac.com/ephemeris](https://www.dreamingzodiac.com/ephemeris)
 
