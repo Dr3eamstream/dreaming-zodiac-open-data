@@ -5,8 +5,8 @@ title: "Dreaming Zodiac Open Data"
 authors:
   - name: "Dreaming Zodiac"
     website: "https://www.dreamingzodiac.com"
-date-released: "2026-12-23"
-version: "1.4.0"
+date-released: "2026-12-24"
+version: "1.5.0"
 license: CC-BY-4.0
 url: "https://www.dreamingzodiac.com/data"
 doi: "10.5281/zenodo.25531335"

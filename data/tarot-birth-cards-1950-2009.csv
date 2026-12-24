@@ -1,0 +1,23 @@
+number,card,birth_dates,percent
+1,The Magician,0,0
+2,The High Priestess,365,1.67
+3,The Empress,730,3.33
+4,The Emperor,1051,4.8
+5,The Hierophant,2328,10.62
+6,The Lovers,2427,11.07
+7,The Chariot,2388,10.9
+8,Strength,2213,10.1
+9,The Hermit,1908,8.71
+10,Wheel of Fortune,1511,6.89
+11,Justice,1106,5.05
+12,The Hanged Man,701,3.2
+13,Death,341,1.56
+14,Temperance,109,0.5
+15,The Devil,8,0.04
+16,The Tower,45,0.21
+17,The Star,218,0.99
+18,The Moon,525,2.4
+19,The Sun,923,4.21
+20,Judgement,966,4.41
+21,The World,1006,4.59
+22,The Fool,1046,4.77

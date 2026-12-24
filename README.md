@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25531335.svg)](https://doi.org/10.5281/zenodo.25531335)
 
-Twenty documented data sets about birthdays, zodiac signs, the Moon, Mercury retrogrades, planet positions, Lunar New Year, dreams and the next two total solar eclipses. They come from studies published on [Dreaming Zodiac](https://www.dreamingzodiac.com/data), and every file is plain CSV (UTF-8, comma separated, one header row).
+Twenty-three documented data sets about birthdays, zodiac signs, the Moon, planet retrogrades, the seasons, planet positions, Lunar New Year, dreams and the next two total solar eclipses. They come from studies published on [Dreaming Zodiac](https://www.dreamingzodiac.com/data), and every file is plain CSV (UTF-8, comma separated, one header row).
 
 Several of them test popular beliefs, and some of the answers are "no": Nobel laureates are spread over the zodiac signs as chance would have it, and the full moon barely changes the number of births. Astrology and numerology are cultural traditions; nothing here is evidence that they predict anything.
 
@@ -20,6 +20,9 @@ Several of them test popular beliefs, and some of the answers are "no": Nobel la
 | [Is any zodiac sign over-represented among Nobel laureates?](#nobel-signs) | No – the spread fits chance (p = 0.156). | [CSV](data/nobel-laureates-by-sun-sign.csv), [CSV](data/nobel-laureates-birth-dates.csv) |
 | [Are some zodiac signs and birthdays over-represented in the US Congress?](#congress-signs) | One birthday stands out: 70 members were born on February 22, George Washington's birthday, about twice the 33 expected. | [CSV](data/us-congress-members-by-sun-sign.csv), [CSV](data/us-congress-members-by-birthday.csv) |
 | [How often and for how long is Mercury retrograde?](#mercury-retrogrades) | Mercury turns retrograde 633 times in 201 years and spends 19.1 % of the time moving backwards. | [CSV](data/mercury-retrogrades-1900-2100.csv) |
+| [When is each planet retrograde from 2025 to 2030?](#planet-retrogrades) | 57 retrogrades fall in these six years: Mercury has 19, Venus four and Mars only three. | [CSV](data/planet-retrogrades-2025-2030.csv) |
+| [When do the seasons begin each year?](#equinoxes-solstices) | The December solstice is on December 21 in eight of eleven years and on December 22 in 2027, 2031 and 2035 (UTC). | [CSV](data/equinoxes-solstices-2025-2035.csv) |
+| [Which tarot birth card is the rarest?](#birth-date-arcana) | The Devil (15), on 8 of 21,915 birth dates; The Magician never appears. | [CSV](data/tarot-birth-cards-1950-2009.csv), [CSV](data/destiny-matrix-centres-1950-2009.csv) |
 | [How much do the zodiac sign dates move from year to year?](#zodiac-sign-dates) | Each of the 12 boundaries wanders across about two and a half days between 1900 and 2100. For births from 1950 to 2025 a standard list of fixed dates gives the wrong Sun sign for 1.3 % of birth moments (UTC), about one in 79. | [CSV](data/zodiac-sign-dates-1900-2100.csv) |
 | [Are fewer babies born in the Year of the Goat?](#goat-year-births) | In China, yes: the birth rate was below the surrounding years in all five Goat years from 1967 to 2015, by 4.8 % on average, the lowest of the twelve animals. | [CSV](data/birth-rate-by-chinese-zodiac-year-1962-2022.csv) |
 | [Is Lunar New Year on the same day in China, Korea and Vietnam?](#lunar-new-year-dates) | Usually. From 1976 to 2050 the dates differ in only seven years: 1985, 1988, 1997, 2007, 2027, 2028 and 2030. In 2027 China and Vietnam celebrate on February 6 and South Korea on February 7, because the new moon falls at 23:56 in Beijing and 00:56 in Seoul. | [CSV](data/lunar-new-year-china-korea-vietnam-1976-2100.csv) |
@@ -201,6 +204,43 @@ Full study: [dreamingzodiac.com/articles/zodiac-sign-of-most-politicians](https:
 
 More: [dreamingzodiac.com/articles/mercury-retrograde-dates-survival-guide](https://www.dreamingzodiac.com/articles/mercury-retrograde-dates-survival-guide)
 
+<a id="planet-retrogrades"></a>
+
+## Retrograde dates of all eight planets, 2025–2030
+
+**When is each planet retrograde from 2025 to 2030?** 57 retrogrades fall in these six years, and 54 of them begin in them. Mercury has 19 of 19 to 24 days, Venus four and Mars only three. Pluto's are the longest at 163 to 164 days.
+
+**Method.** Stations from our own ephemeris, given as UTC dates. On December 24, 2026 all 114 turning dates were compared with daily longitudes from [NASA JPL Horizons](https://ssd.jpl.nasa.gov/horizons/) and every one agreed.
+
+- [`planet-retrogrades-2025-2030.csv`](data/planet-retrogrades-2025-2030.csv) (57 rows): `planet`, `station_retrograde_utc`, `station_direct_utc`, `days`
+
+More: [dreamingzodiac.com/ephemeris](https://www.dreamingzodiac.com/ephemeris#retrogrades)
+
+<a id="equinoxes-solstices"></a>
+
+## Equinoxes and solstices, 2025–2035
+
+**On what day and at what time do the seasons begin each year?** The December solstice falls on December 21 in eight of the eleven years and on December 22 in 2027, 2031 and 2035 (UTC). The March equinox is on March 20 in every one of them.
+
+**Method.** The moment the Sun reaches 0°, 90°, 180° and 270° of ecliptic longitude, solved from our own ephemeris to the minute. All 44 times are within one minute of [NASA JPL Horizons](https://ssd.jpl.nasa.gov/horizons/).
+
+- [`equinoxes-solstices-2025-2035.csv`](data/equinoxes-solstices-2025-2035.csv) (44 rows): `year`, `event`, `time_utc`
+
+More: [dreamingzodiac.com/articles/solstices-equinoxes-2027](https://www.dreamingzodiac.com/articles/solstices-equinoxes-2027#by-year)
+
+<a id="birth-date-arcana"></a>
+
+## Tarot birth cards and Destiny Matrix centres, birth dates 1950–2009
+
+**Which tarot birth card is the rarest?** The Devil (15) is the rarest Personality card, on 8 of 21,915 birth dates, and The Magician never appears. In the Destiny Matrix six of the 22 numbers never stand in the centre.
+
+**Method.** Each calendar day from January 1, 1950 to December 31, 2009 was counted once. These are shares of dates, not of people.
+
+- [`tarot-birth-cards-1950-2009.csv`](data/tarot-birth-cards-1950-2009.csv) (22 rows): `number`, `card`, `birth_dates`, `percent`
+- [`destiny-matrix-centres-1950-2009.csv`](data/destiny-matrix-centres-1950-2009.csv) (22 rows): `number`, `birth_dates`, `percent`
+
+More: [dreamingzodiac.com/tarot/birth-card](https://www.dreamingzodiac.com/tarot/birth-card#rarity)
+
 <a id="zodiac-sign-dates"></a>
 
 ## Exact zodiac sign dates, 1900–2100
@@ -327,6 +367,7 @@ The data sets are free to use, also commercially, under [CC BY 4.0](LICENSE). Pl
 
 ## Changes
 
+- **1.5.0 (2026-12-24):** retrogrades of all eight planets 2025–2030, equinoxes and solstices 2025–2035, tarot birth cards and Destiny Matrix centres of all birth dates 1950–2009.
 - **1.4.0 (2026-12-23):** births by zodiac sign in 37 European and neighbouring countries; numerology numbers of US first names.
 - **1.3.0 (2026-12-23):** void-of-course Moon 1900–2100, all 395 towns in the 2027 path of totality, daily ephemeris 1930–2024.
 - **1.2.0 (2026-12-23):** six new data sets (Mercury retrogrades, zodiac sign dates, birth rates by Chinese zodiac year, Lunar New Year dates, rising sign frequency, daily ephemeris). The Human Design centers were recalculated with a more accurate ephemeris; shares changed by at most 0.2 points.
